@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="InventoryReportDataset"
+           targetNamespace="http://tempuri.org/InventoryReportDataset.xsd"
+           xmlns:mstns="http://tempuri.org/InventoryReportDataset.xsd"
+           xmlns="http://tempuri.org/InventoryReportDataset.xsd"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:msdata="urn:schemas-microsoft-com:xml-msdata"
+           attributeFormDefault="qualified"
+           elementFormDefault="qualified">
+  <xs:element name="InventoryReportDataset" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+
+        <xs:element name="InventoryReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+              <xs:element name="Barcode" type="xs:string" minOccurs="0" />
+              <xs:element name="Category" type="xs:string" minOccurs="0" />
+              <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Quantity" type="xs:int" minOccurs="0" />
+              <xs:element name="StockStatus" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="StockMutationReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MutationDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ProductCode" type="xs:string" minOccurs="0" />
+              <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+              <xs:element name="Category" type="xs:string" minOccurs="0" />
+              <xs:element name="MovementType" type="xs:string" minOccurs="0" />
+              <xs:element name="Quantity" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="DashboardSummaryReport">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ReportTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="StartDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="EndDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TotalStock" type="xs:int" minOccurs="0" />
+              <xs:element name="TotalIn" type="xs:int" minOccurs="0" />
+              <xs:element name="TotalOut" type="xs:int" minOccurs="0" />
+              <xs:element name="NetMovement" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="DashboardMovementChart">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MutationDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TotalIn" type="xs:int" minOccurs="0" />
+              <xs:element name="TotalOut" type="xs:int" minOccurs="0" />
+              <xs:element name="NetMovement" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="DashboardStockStatusChart">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="StockStatus" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProducts" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="DashboardCriticalProducts">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ID" type="xs:int" minOccurs="0" />
+              <xs:element name="Code" type="xs:string" minOccurs="0" />
+              <xs:element name="Product" type="xs:string" minOccurs="0" />
+              <xs:element name="Stock" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
